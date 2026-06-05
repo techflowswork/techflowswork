@@ -42,10 +42,12 @@ Automation lab. I take ideas and ship them with AI — self-hosted infra, applie
       </div>
     </td>
     <td width="50%">
-      <h3 align="center">more soon</h3>
+      <h3 align="center">chigu</h3>
       <div align="center">
-        <img src="https://img.shields.io/badge/WIP-grey?style=for-the-badge">
-        <p>Automation workflows, agent tooling and self-hosted infra. Shipping in the open.</p>
+        <a href="https://chigu.techflows.work">
+          <img src="https://img.shields.io/badge/SITE-black?style=for-the-badge&logo=anthropic&logoColor=white">
+        </a>
+        <p>Bitcoin-native AI agent that covers its own costs in sats. Self-hosted, modular by layer, building in public — Lightning + L402 + Nostr.</p>
       </div>
     </td>
   </tr>
@@ -55,6 +57,6 @@ Automation lab. I take ideas and ship them with AI — self-hosted infra, applie
 
 ## 🌐 Find me
 
-🔗 [techflows.work](https://techflows.work)
+🔗 [techflows.work](https://techflows.work) · 🤖 [chigu — Bitcoin-native agent](https://chigu.techflows.work)
 
 <!-- TODO techflows: agrega aqui tu Nostr npub / Lightning address publica de la marca cuando la definas -->
