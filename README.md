@@ -38,7 +38,7 @@ Automation lab. I take ideas and ship them with AI — self-hosted infra, applie
         <a href="https://github.com/techflowswork/l402-mcp">
           <img src="https://img.shields.io/badge/CODE-black?style=for-the-badge&logo=github">
         </a>
-        <p>MCP server that lets any AI agent pay L402 (Lightning) APIs — with a hard-coded spending cap that lives in code, not in the system prompt. Anti-jailbreak by design.</p>
+        <p>MCP server that lets any AI agent pay L402 (Lightning) APIs — real payments via NWC, with a hard-coded spending cap that lives in code, not in the system prompt. Anti-jailbreak by design.</p>
       </div>
     </td>
     <td width="50%">
@@ -55,8 +55,14 @@ Automation lab. I take ideas and ship them with AI — self-hosted infra, applie
 
 ---
 
+## ⚡ Pay my server
+
+A live L402 server sits behind MCP at `l402.techflows.work/mcp`. Your agent can play solo: it asks for the resource, gets a ~21-sat Lightning invoice, pays it with [l402-mcp](https://github.com/techflowswork/l402-mcp#jugar-paga-un-servidor-mcp-l402-en-vivo), and unlocks the content — no human in the loop.
+
+---
+
 ## 🌐 Find me
 
 🔗 [techflows.work](https://techflows.work) · 🤖 [chigu — Bitcoin-native agent](https://chigu.techflows.work)
 
-<!-- TODO techflows: agrega aqui tu Nostr npub / Lightning address publica de la marca cuando la definas -->
+⚡ Lightning: `techflows@blink.sv` · 🟣 Nostr: `npub1ahlmfhkf4rszm2uv45jnkc2jrcwjfmc0dgdgzfese8md8z2ldx4qqy88la`
